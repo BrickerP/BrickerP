@@ -193,50 +193,87 @@ async function listRelativePaths(directory, prefix = '') {
 const readme = await readFile(path.join(root, 'README.md'), 'utf8');
 assert.doesNotMatch(readme, legacyFlow, 'README must not retain the superseded LOOP / LEDGER flow');
 
-const POSITIONING = 'AI agent & backend engineer — I take agents from demo to production: MCP tools, guardrails, evals, billing, real-time systems.';
+const POSITIONING_LEAD = '**AI agent & backend engineer.** I take agents from demo to production: MCP tools, guardrails, evals, billing, real-time systems.';
 const SITE_URL = 'https://brickerp.github.io/';
 const WORK_URL = 'https://brickerp.github.io/#work';
 const LEDGER_URL = 'https://brickerp.github.io/ai-usage-report/';
 const DASHBOARD_URL = 'https://quant.oakrelay.dpdns.org/';
 const ARCHITECTURE_URL = 'https://brickerp.github.io/work/quant/architecture/';
 const CONTACT_URL = 'https://brickerp.github.io/#contact';
-const availabilityLine = 'Part-time / contract · ~20 h/wk · US permanent resident · Diamond Bar, California';
-const expectedReadme = `# Yupeng Lu\n\n**${POSITIONING}**\n\n${camoNote}\n\n${gateLines.join('\n\n')}\n\n${availabilityLine}\n`;
+const HIRE_URL = 'https://brickerp.github.io/hire/';
+const AVAILABILITY = 'Open to full-time roles (open to relocating to SF Bay Area, onsite/hybrid) and part-time/contract (~20 h/week). US Permanent Resident, no sponsorship needed. Diamond Bar, CA.';
+const resumeFacts = [
+  'Current: Software Engineer, Baidu (MeDo / 秒哒), 2026-07 to present.',
+  'Previously: AI Agent Engineer, Cookiy AI, 2025-08 to 2026-07.',
+  AVAILABILITY,
+  '**Baidu (MeDo / 秒哒)** · Software Engineer · 2026-07 to present',
+  '19 repos, 600+ changes, 41 MCP tools.',
+  '**Cookiy AI** · AI Agent Engineer · 2025-08 to 2026-07',
+  '1,040 PRs at Cookiy.',
+  '**SMU** · Software Engineer · Feb 2024 to Jan 2026 · Los Angeles, CA',
+  '**Huawei** · Software Engineer, SPU Development · Apr 2023 to Feb 2024 · Beijing',
+  'TypeScript/Node.js, Python, Java/Spring Boot, MCP, agent guardrails, evals, billing, real-time systems/LiveKit, distributed systems, Kafka, Kubernetes, AWS.',
+  '1,577 stars.',
+  'M.S. Mathematical Finance & FinTech, Boston University, Jan 2023.',
+  'B.A. Physics, Ohio State University, 2021.',
+  '(currently restricted)',
+];
+const resumeLinks = [
+  ['yplmicro@gmail.com', 'mailto:yplmicro@gmail.com'],
+  ['Hire page', HIRE_URL],
+  ['X @trashConsumer', 'https://x.com/trashConsumer'],
+  ['LinkedIn', 'https://www.linkedin.com/in/yupeng-lu-845a0b411'],
+  ['user-research-skill', 'https://github.com/cookiy-ai/user-research-skill'],
+  ['cookiy-cli', 'https://github.com/cookiy-ai/cookiy-cli'],
+  ['agent-stack-index', 'https://github.com/BrickerP/agent-stack-index'],
+  ['mcp-stdio-allowlist', 'https://github.com/BrickerP/mcp-stdio-allowlist'],
+  ['agent-loop-breaker', 'https://github.com/BrickerP/agent-loop-breaker'],
+  ['agent-event-bus', 'https://github.com/BrickerP/agent-event-bus'],
+  ['eval-set-gate', 'https://github.com/BrickerP/eval-set-gate'],
+];
 
-assert.equal(readme, expectedReadme, 'README must be the positioning line, four static gate cards, then one status line');
-assert.ok(readme.startsWith(`# Yupeng Lu\n\n**${POSITIONING}**\n\n`), 'the bold positioning line must follow the H1');
+assert.ok(readme.startsWith(`# Yupeng Lu\n\n${POSITIONING_LEAD}\n\n`), 'the positioning line must follow the H1 and must not use an em dash');
 assert.equal(readme.split(camoNote).length, 2, 'README must document the Camo ?v= cache-bust once');
+assert.ok(readme.indexOf(camoNote) < readme.indexOf(gateLines[0]), 'the Camo note sits above the gates');
 assert.doesNotMatch(readme, /<svg\b/i, 'README must not inline SVG; GitHub strips it');
 assert.doesNotMatch(readme, /^\*\*(?:Backend Engineer|AI Agent Engineer|Backend \/ AI Platform Engineer)\b/m, 'superseded role lines are forbidden');
 assert.doesNotMatch(readme, /re-measure pending|pending re-measure|\bpending\b/i, 'README must not lead with a pending measurement');
 assert.doesNotMatch(readme, /AI x Finance|markets (?:&|and) macro|especially for finance/i, 'finance is an exhibit, not the positioning');
 assert.doesNotMatch(readme, /brickerp\.github\.io\/resume(?!\.pdf)/, 'the resume link must point at the PDF that exists');
-assert.doesNotMatch(readme, /\[(?:Live dashboard|Contact|Architecture|Proof)\]\(/, 'L0 doors stay the four gate cards');
+assert.doesNotMatch(readme, /\[(?:Live dashboard|Contact|Architecture|Proof)\]\(/, 'those labels are not resume links');
 assert.equal(readme.split(ARCHITECTURE_URL).length, 1, 'Architecture is not an L0 door');
 assert.equal(readme.split(DASHBOARD_URL).length, 1, 'the live dashboard is not an L0 door');
 assert.doesNotMatch(readme, /Live dashboard|quant\.oakrelay|\[Architecture\]|\/work\/quant\/architecture/i, 'Live dashboard and Architecture are not L0 doors; quant proof stays on the site');
-assert.doesNotMatch(readme, /Fig\.0|Workers details|MCP key/i, 'README stays L0: no figure captions, Workers internals, or MCP keys');
-assert.doesNotMatch(readme, /quant-trading|github\.com|\/blob\/|\/commit\/|cloudfront\.net|\/hire\b|human-zine|incident report/i, 'README must not link the quant-trading repo, CloudFront, /hire, a GitHub blob, or the zine');
+assert.doesNotMatch(readme, /Fig\.0|Workers details|MCP key/i, 'README stays clear of figure captions, Workers internals, and MCP keys');
+assert.doesNotMatch(readme, /quant-trading|\/blob\/|\/commit\/|cloudfront\.net|human-zine|incident report/i, 'README must not link the quant-trading repo, CloudFront, a GitHub blob, or the zine');
 assert.doesNotMatch(readme, /experiments\/|README\.md\)/, 'README posters must not link to GitHub commit or experiment markdown files');
-assert.doesNotMatch(readme, /\n### Proof\n/, 'proof numbers live on the proof card; do not bring back the Proof list');
-assert.match(readme, /1,040 PRs at Cookiy/, 'proof alt must include 1,040 PRs at Cookiy');
+assert.doesNotMatch(readme, /\n### Proof\n/, 'proof numbers live in the experience section and on the proof card');
+assert.match(readme, /1,040 PRs at Cookiy/, 'proof must include 1,040 PRs at Cookiy');
 assert.match(readme, /600\+ changes across 19 repos at Baidu MeDo/, 'proof alt must include 600+ changes across 19 repos at Baidu MeDo');
-assert.match(readme, /41 MCP tools/, 'proof alt must include 41 MCP tools');
-assert.ok(readme.includes(availabilityLine), 'status line must state part-time hours, residency, and Diamond Bar');
-assert.match(readme, /~20 h\/wk/, 'status line must use ~20 h/wk');
+assert.match(readme, /41 MCP tools/, 'proof must include 41 MCP tools');
+for (const fact of resumeFacts) assert.ok(readme.includes(fact), `README missing resume fact: ${fact}`);
+assert.match(readme, /~20 h\/week/, 'availability must state ~20 h/week');
+assert.doesNotMatch(readme.replace(/<!--[\s\S]*?-->/g, ''), /—|–|--/, 'readable README text has no em dash, en dash, or double hyphen');
+assert.doesNotMatch(readme, /\b(?:phone|mobile|tel:)\b/i, 'README has no phone number');
+assert.ok(readme.indexOf(AVAILABILITY) < readme.indexOf(gateLines[0]), 'availability is readable text above the gates');
 assert.ok(readme.indexOf(gateLines[0]) < readme.indexOf(gateLines[1]), 'the hero gate is the first card');
 assert.ok(readme.indexOf(gateLines[1]) < readme.indexOf(gateLines[2]), 'the proof gate sits before the ledger');
 assert.ok(readme.indexOf(gateLines[2]) < readme.indexOf(gateLines[3]), 'the ledger gate sits between proof and contact');
-assert.ok(readme.indexOf(gateLines[3]) < readme.indexOf(availabilityLine), 'the status line sits under the four gates');
+assert.ok(readme.indexOf(gateLines[3]) < readme.indexOf('\n## Experience\n'), 'experience follows the four gates');
+assert.ok(readme.indexOf('\n## Experience\n') < readme.indexOf('\n## Skills\n'), 'skills follow experience');
+assert.ok(readme.indexOf('\n## Skills\n') < readme.indexOf('\n## Selected work\n'), 'selected work follows skills');
+assert.ok(readme.indexOf('\n## Selected work\n') < readme.indexOf('\n## Education\n'), 'education is last, after the engineering work');
+assert.equal(readme.slice(0, readme.indexOf('\n## Education\n')).includes('Finance'), false, 'do not lead with finance; the degree name stays in Education');
 assert.equal(gateAssets[0].href, SITE_URL, 'the hero gate opens the site');
 assert.equal(gateAssets[1].href, WORK_URL, 'the proof gate opens Selected Work');
 assert.equal(gateAssets[2].href, LEDGER_URL, 'the ledger gate opens The Compute Ledger');
 assert.equal(gateAssets[3].href, CONTACT_URL, 'the contact gate opens #contact');
+assert.equal(readme.split(HIRE_URL).length, 2, 'the hire page is linked once');
 
-const proseBeforeCards = readme.split('<a href=')[0];
-assert.ok(proseBeforeCards.split(/\s+/).filter(Boolean).length <= 80, 'prose above the gates must stay the positioning line and the Camo note');
-
-const tracedFigures = new Set(['20']);
+// Sourced figures only. 1,577 is cookiy-ai/user-research-skill stargazers_count
+// from the GitHub API on 2026-11-30. Earlier-role dates are from
+// https://brickerp.github.io/about/ (SMU Feb 2024 to Jan 2026, Huawei Apr 2023 to Feb 2024).
+const tracedFigures = new Set(['20', '07', '08', '19', '41', '600+', '1,040', '1,577', '2021', '2023', '2024', '2025', '2026']);
 const prose = readme.replace(/\]\([^)]+\)/g, ']').replace(/<img\b[^>]*>/g, '').replace(/<a\b[^>]*>/g, '');
 for (const raw of prose.match(/(?<![A-Za-z\d])\d[\d,./]*(?:\+|K)?(?![A-Za-z])/g) ?? []) {
   const figure = raw.replace(/[.,/]+$/, '');
@@ -245,10 +282,11 @@ for (const raw of prose.match(/(?<![A-Za-z\d])\d[\d,./]*(?:\+|K)?(?![A-Za-z])/g)
 
 assert.deepEqual(
   [...readme.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map((match) => [match[1], match[2]]),
-  [],
-  'the profile face has no markdown links; the four gate cards are the doors',
+  resumeLinks,
+  'resume links are the contact row plus the seven selected-work repos',
 );
-assert.doesNotMatch(readme, /\[Mail\]|\[X\]|\[Site\]|mailto:/, 'no Mail, X, or Site markdown row under the contact card');
+assert.doesNotMatch(readme, /\[Mail\]|\[Site\]/, 'no Mail or Site chip row');
+assert.equal(readme.split('mailto:yplmicro@gmail.com').length, 2, 'email is the one mailto link');
 assert.doesNotMatch(readme, /beijing-loop|notebook-film|profile-cards|workers\.dev/, 'L0 visuals are the four gates; the Beijing film and Worker card stay off the profile face');
 assert.equal((readme.match(/src="https?:\/\//g) ?? []).length, 0, 'README images are self-hosted gate SVGs');
 assert.equal((readme.match(/<img\b/g) ?? []).length, 4, 'README images are the four gates');
@@ -635,4 +673,4 @@ for (const relative of experimentPaths.filter((entry) => /\.(?:md|svg)$/i.test(e
   assert.doesNotMatch(await readFile(path.join(root, 'experiments', relative), 'utf8'), /PAST FIXATIONS/i, `${relative}: phase one must not fabricate a past-fixations section`);
 }
 
-console.log('Profile README contract verified: positioning line, three dark gate cards, status line, traced figures, archived spreads.');
+console.log('Profile README contract verified: resume text, four gate cards, traced figures, archived spreads.');
