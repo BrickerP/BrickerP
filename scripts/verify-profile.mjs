@@ -253,7 +253,8 @@ assert.match(readme, /600\+ changes across 19 repos at Baidu MeDo/, 'proof alt m
 assert.match(readme, /41 MCP tools/, 'proof must include 41 MCP tools');
 for (const fact of resumeFacts) assert.ok(readme.includes(fact), `README missing resume fact: ${fact}`);
 assert.match(readme, /~20 h\/week/, 'availability must state ~20 h/week');
-assert.doesNotMatch(readme.replace(/<!--[\s\S]*?-->/g, ''), /—|–|--/, 'readable README text has no em dash, en dash, or double hyphen');
+const readableReadme = readme.split('\n').filter((line) => line !== camoNote).join('\n');
+assert.doesNotMatch(readableReadme, /—|–|--/, 'readable README text has no em dash, en dash, or double hyphen');
 assert.doesNotMatch(readme, /\b(?:phone|mobile|tel:)\b/i, 'README has no phone number');
 assert.ok(readme.indexOf(AVAILABILITY) < readme.indexOf(gateLines[0]), 'availability is readable text above the gates');
 assert.ok(readme.indexOf(gateLines[0]) < readme.indexOf(gateLines[1]), 'the hero gate is the first card');
