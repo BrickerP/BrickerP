@@ -216,13 +216,12 @@ const resumeFacts = [
   '1,577 stars.',
   'M.S. Mathematical Finance & FinTech, Boston University, Jan 2023.',
   'B.A. Physics, Ohio State University, 2021.',
-  '(currently restricted)',
 ];
 const resumeLinks = [
   ['yplmicro@gmail.com', 'mailto:yplmicro@gmail.com'],
   ['Hire page', HIRE_URL],
   ['X @trashConsumer', 'https://x.com/trashConsumer'],
-  ['LinkedIn', 'https://www.linkedin.com/in/yupeng-lu-845a0b411'],
+  ['LinkedIn', 'https://www.linkedin.com/in/yupeng-lu-41b269454/'],
   ['user-research-skill', 'https://github.com/cookiy-ai/user-research-skill'],
   ['cookiy-cli', 'https://github.com/cookiy-ai/cookiy-cli'],
   ['agent-stack-index', 'https://github.com/BrickerP/agent-stack-index'],
