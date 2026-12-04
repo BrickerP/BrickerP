@@ -6,7 +6,7 @@ Current: Software Engineer, Baidu (MeDo / 秒哒), 2026-07 to present. Previousl
 
 Open to full-time roles (open to relocating to SF Bay Area, onsite/hybrid) and part-time/contract (~20 h/week). US Permanent Resident, no sponsorship needed. Diamond Bar, CA.
 
-[yplmicro@gmail.com](mailto:yplmicro@gmail.com) · [Hire page](https://brickerp.github.io/hire/) · [X @trashConsumer](https://x.com/trashConsumer) · [LinkedIn](https://www.linkedin.com/in/yupeng-lu-845a0b411) (currently restricted)
+[yplmicro@gmail.com](mailto:yplmicro@gmail.com) · [Hire page](https://brickerp.github.io/hire/) · [X @trashConsumer](https://x.com/trashConsumer) · [LinkedIn](https://www.linkedin.com/in/yupeng-lu-41b269454/)
 
 <!-- GitHub Camo caches README images. After a card SVG changes, bump ?v= on that img src so the profile refreshes. -->
 
