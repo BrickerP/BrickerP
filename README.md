@@ -4,7 +4,7 @@
 
 Current: Software Engineer, Baidu (MeDo / 秒哒), 2026-07 to present. Previously: AI Agent Engineer, Cookiy AI, 2025-08 to 2026-07.
 
-Open to full-time roles (open to relocating to SF Bay Area, onsite/hybrid) and part-time/contract (~20 h/week). US Permanent Resident, no sponsorship needed. Diamond Bar, CA.
+Open to full-time roles (open to relocating to SF Bay Area, onsite/hybrid) and part-time/contract (~20 h/week). US Permanent Resident, no sponsorship needed. Based in Beijing, China.
 
 [yplmicro@gmail.com](mailto:yplmicro@gmail.com) · [Hire page](https://brickerp.github.io/hire/) · [X @trashConsumer](https://x.com/trashConsumer) · [LinkedIn](https://www.linkedin.com/in/yupeng-lu-41b269454/)
 
