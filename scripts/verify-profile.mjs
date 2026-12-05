@@ -201,7 +201,7 @@ const DASHBOARD_URL = 'https://quant.oakrelay.dpdns.org/';
 const ARCHITECTURE_URL = 'https://brickerp.github.io/work/quant/architecture/';
 const CONTACT_URL = 'https://brickerp.github.io/#contact';
 const HIRE_URL = 'https://brickerp.github.io/hire/';
-const AVAILABILITY = 'Open to full-time roles (open to relocating to SF Bay Area, onsite/hybrid) and part-time/contract (~20 h/week). US Permanent Resident, no sponsorship needed. Diamond Bar, CA.';
+const AVAILABILITY = 'Open to full-time roles (open to relocating to SF Bay Area, onsite/hybrid) and part-time/contract (~20 h/week). US Permanent Resident, no sponsorship needed. Based in Beijing, China.';
 const resumeFacts = [
   'Current: Software Engineer, Baidu (MeDo / 秒哒), 2026-07 to present.',
   'Previously: AI Agent Engineer, Cookiy AI, 2025-08 to 2026-07.',
