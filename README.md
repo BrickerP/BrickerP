@@ -1,24 +1,33 @@
 # Yupeng Lu
 
-**AI agent & backend engineer.** I take agents from demo to production: MCP tools, guardrails, evals, billing, real-time systems.
+AI & backend engineer at Baidu. Previously at Cookiy AI. [Work with me](https://brickerp.github.io/hire/) · [X](https://x.com/trashConsumer)
 
-Current: Software Engineer, Baidu (MeDo / 秒哒), 2026-07 to present. Previously: AI Agent Engineer, Cookiy AI, 2025-08 to 2026-07.
+<p>
+<a href="https://brickerp.github.io/work/quant/"><picture>
+  <source media="(max-width: 900px)" width="90%" srcset="assets/opening-minute-compact.svg">
+  <img align="left" width="55%" src="assets/opening-minute.svg" alt="From the workbench: The missing opening minute. A live scan and backtest can both mistake the first minute they see for the market open. Here the 09:30 bar is missing and the first bar arrives at 09:31. Read the public trading case study.">
+</picture></a>
+</p>
 
-Open to full-time roles (open to relocating to SF Bay Area, onsite/hybrid) and part-time/contract (~20 h/week). US Permanent Resident, no sponsorship needed. Based in Beijing, China.
+<img src="assets/research-and-notes.svg" width="148" alt="Research &amp; notes">
 
-[yplmicro@gmail.com](mailto:yplmicro@gmail.com) · [Hire page](https://brickerp.github.io/hire/) · [X @trashConsumer](https://x.com/trashConsumer) · [LinkedIn](https://www.linkedin.com/in/yupeng-lu-41b269454/)
+### [Which tools do coding agents pick?](https://brickerp.github.io/agent-stack-index/)
 
-<!-- GitHub Camo caches README images. After a card SVG changes, bump ?v= on that img src so the profile refreshes. -->
+10 models, 29 categories, and the stacks they reach for.
 
-<a href="https://brickerp.github.io/"><img src="assets/gate-hero.svg?v=1" width="100%" alt="AI agent to production: MCP, guardrails, evals, and billing. Open the site."></a>
+### [Did the assistant actually contact anyone?](https://github.com/yf0522/ai-companion-runtime/pull/57)
 
-<a href="https://brickerp.github.io/#work"><img src="assets/gate-proof.svg?v=1" width="100%" alt="Selected work in the public count: 1,040 PRs at Cookiy, 600+ changes across 19 repos at Baidu MeDo, and 41 MCP tools."></a>
+Following a request from a tool call to a family-visible record.
 
-<a href="https://brickerp.github.io/ai-usage-report/"><img src="assets/gate-ledger.svg?v=1" width="100%" alt="AI Usage, The Compute Ledger: a live archive of recorded model traffic. Open the ledger."></a>
+<br clear="all">
 
-<a href="https://brickerp.github.io/#contact"><img src="assets/gate-contact.svg?v=2" width="100%" alt="Contact by mail, on X, or on the site. Open the contact section."></a>
+[Trading architecture](https://brickerp.github.io/work/quant/architecture/) · [WeChat × OpenCode](https://github.com/BrickerP/wechat-opencode-bot)
+
+[Portfolio](https://brickerp.github.io/) · [The Compute Ledger](https://brickerp.github.io/ai-usage-report/) · [Email](mailto:yplmicro@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yupeng-lu-41b269454/)
 
 ## Experience
+
+Open to full-time roles (open to relocating to SF Bay Area, onsite/hybrid) and part-time/contract (~20 h/week). US Permanent Resident, no sponsorship needed. Based in Beijing, China.
 
 **Baidu (MeDo / 秒哒)** · Software Engineer · 2026-07 to present
 

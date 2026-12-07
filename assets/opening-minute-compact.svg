@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="278" height="218" viewBox="0 0 278 218" role="img" aria-labelledby="title desc">
+  <title id="title">The missing opening minute</title>
+  <desc id="desc">Illustration. A live scan and a backtest can agree on the wrong price. The opening bar at 09:30 is missing. The first observed bar at 09:31 is not the open.</desc>
+  <rect width="278" height="218" rx="4" fill="#faf9f4"/>
+  <text x="12" y="21" fill="#49625d" font-family="monospace" font-size="12">From the workbench</text>
+  <text x="12" y="50" fill="#252b2a" font-family="Georgia, serif" font-size="22" letter-spacing="-.7">The missing opening minute</text>
+  <text x="12" y="75" fill="#404b48" font-family="Arial, sans-serif" font-size="15">
+    <tspan x="12">A live scan and a backtest can both</tspan>
+    <tspan x="12" dy="20">mistake the first bar for the open.</tspan>
+  </text>
+  <path d="M22 149 Q113 151 253 148" fill="none" stroke="#a6aba2" stroke-width="1.5"/>
+  <circle cx="54" cy="149" r="6" fill="#faf9f4" stroke="#a74932" stroke-width="2" stroke-dasharray="3 2"/>
+  <circle cx="174" cy="150" r="5" fill="#244e48"/>
+  <text x="19" y="123" fill="#a74932" font-family="Georgia, serif" font-style="italic" font-size="17">Opening bar missing</text>
+  <path d="M28 128 Q43 127 51 139 M45 137 L52 141 L52 134" fill="none" stroke="#a74932" stroke-width="1.5"/>
+  <g fill="#394740" font-family="monospace" font-size="16" text-anchor="middle">
+    <text x="54" y="174">09:30</text>
+    <text x="174" y="174">09:31</text>
+  </g>
+  <path d="M152 180 Q172 184 197 179" fill="none" stroke="#406b61" stroke-width="1.5"/>
+  <text x="174" y="203" text-anchor="middle" fill="#355951" font-family="Georgia, serif" font-style="italic" font-size="17">first bar received</text>
+</svg>
