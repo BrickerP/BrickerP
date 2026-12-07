@@ -195,7 +195,10 @@ assert.match(readme, /<br clear="all">[\s\S]+## Experience/, 'clear the floating
 // https://brickerp.github.io/about/ (SMU Feb 2024 to Jan 2026, Huawei Apr 2023 to Feb 2024).
 // The Agent Stack Index October pilot covers 10 models and 29 categories.
 const tracedFigures = new Set(['10', '29', '20', '07', '08', '19', '41', '600+', '1,040', '1,577', '2021', '2023', '2024', '2025', '2026']);
-const prose = readme.replace(/\]\([^)]+\)/g, ']').replace(/<[^>]*>/g, '');
+const prose = readme.split('\n')
+  .filter((line) => !line.trimStart().startsWith('<'))
+  .join('\n')
+  .replace(/\]\([^)]+\)/g, ']');
 for (const raw of prose.match(/(?<![A-Za-z\d])\d[\d,./]*(?:\+|K)?(?![A-Za-z])/g) ?? []) {
   const figure = raw.replace(/[.,/]+$/, '');
   assert.ok(tracedFigures.has(figure), `README figure “${figure}” has no traced source; add the source before the figure`);
