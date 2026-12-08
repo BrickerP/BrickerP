@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="285" viewBox="0 0 440 285" role="img" aria-labelledby="title desc">
+  <title id="title">The missing opening minute</title>
+  <desc id="desc">Illustration. The 09:30 observation is missing. The first bar received at 09:31 cannot establish the opening price.</desc>
+  <rect width="430" height="277" rx="4" fill="#faf9f4"/>
+  <text x="16" y="26" font-family="monospace" font-size="13" fill="#49625d">From the workbench</text>
+  <text x="16" y="62" font-family="Georgia, serif" font-size="32" letter-spacing="-1" fill="#252b2a">The missing opening minute</text>
+  <text x="16" y="92" font-family="Arial, sans-serif" font-size="16" fill="#404b48">
+    <tspan x="16">A live scan and a backtest can agree on the wrong price.</tspan>
+    <tspan x="16" dy="22">Both can mistake the first minute they see for the</tspan>
+    <tspan x="16" dy="22">market open.</tspan>
+  </text>
+  <g transform="translate(0 137)">
+  <path d="M30 60 Q165 62 388 59" fill="none" stroke="#a6aba2" stroke-width="1.5"/>
+  <g fill="#244e48">
+    <circle cx="173" cy="61" r="5"/>
+    <circle cx="264" cy="61" r="5"/>
+    <circle cx="355" cy="60" r="5"/>
+  </g>
+  <circle cx="82" cy="61" r="7" fill="#faf9f4" stroke="#a74932" stroke-width="2.3" stroke-dasharray="3 2"/>
+  <g fill="#394740" font-family="monospace" font-size="17" text-anchor="middle">
+    <text x="82" y="91">09:30</text>
+    <text x="173" y="91">09:31</text>
+    <text x="264" y="91">09:32</text>
+    <text x="355" y="91">09:33</text>
+  </g>
+  <path d="M35 31 Q64 20 78 48 M70 45 L79 50 L78 40" fill="none" stroke="#a74932" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="93" y="33" fill="#a74932" font-family="Georgia, serif" font-style="italic" font-size="21">Opening bar missing</text>
+  <path d="M147 98 Q173 104 199 97" fill="none" stroke="#406b61" stroke-width="1.6"/>
+  <text x="173" y="126" text-anchor="middle" fill="#355951" font-family="Georgia, serif" font-style="italic" font-size="19">first bar received</text>
+  </g>
+</svg>
