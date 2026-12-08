@@ -158,6 +158,8 @@ const resumeFacts = [
   'B.A. Physics, Ohio State University, 2021.',
 ];
 const requiredLinks = [
+  'https://github.com/baidu',
+  'https://github.com/search?q=author%3ABrickerP+merge%3Afalse&type=commits',
   'https://brickerp.github.io/hire/',
   'https://x.com/trashConsumer',
   'https://brickerp.github.io/work/quant/',
@@ -195,7 +197,15 @@ assert.match(readme, /<br clear="all">[\s\S]+## Experience/, 'clear the floating
 // https://brickerp.github.io/about/ (SMU Feb 2024 to Jan 2026, Huawei Apr 2023 to Feb 2024).
 // The Agent Stack Index October pilot covers 10 models and 29 categories.
 const tracedFigures = new Set(['10', '29', '20', '07', '08', '19', '41', '600+', '1,040', '1,577', '2021', '2023', '2024', '2025', '2026']);
-const prose = readme.split('\n')
+const commitLink = /\[(\d{4}-\d{2}-\d{2}) · `([0-9a-f]{7})`\]\(https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/commit\/([0-9a-f]{40})\)/g;
+const selectedCommits = [...readme.matchAll(commitLink)];
+assert.ok(selectedCommits.length > 0, 'include a dated public commit with its permalink');
+for (const [, , shortSha, sha] of selectedCommits) {
+  assert.equal(shortSha, sha.slice(0, shortSha.length), 'display the linked commit SHA');
+}
+assert.match(readme, /<a href="https:\/\/github\.com\/baidu"><img src="assets\/baidu-wordmark\.png"[^>]*alt="Baidu 百度"/, 'the employer wordmark needs its name and public destination');
+
+const prose = readme.replace(commitLink, 'commit').split('\n')
   .filter((line) => !line.trimStart().startsWith('<'))
   .join('\n')
   .replace(/\]\([^)]+\)/g, ']');
@@ -278,7 +288,7 @@ for (const file of noteImages) {
 assert.match(readme, /<img src="assets\/research-and-notes\.svg"[^>]*alt="Research &amp; notes"/, 'give the reading list a theme-independent label');
 const label = await readLocalReference(assetRoot, 'research-and-notes.svg');
 assert.match(label, /<title[^>]*>Research &amp; notes<\/title>/);
-const reservedAssets = new Set([...notebookAssets.map(({ file }) => file), ...noteImages, 'research-and-notes.svg']);
+const reservedAssets = new Set(['baidu-wordmark.png', ...notebookAssets.map(({ file }) => file), ...noteImages, 'research-and-notes.svg']);
 assert.deepEqual(assetNames.filter((name) => !reservedAssets.has(name)), assets.map(({ file }) => file).sort(), `assets must contain exactly the ${assets.length} approved Human Zine spreads plus the notebook assets and opening-minute illustration`);
 
 const svgs = new Map();

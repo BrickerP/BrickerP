@@ -1,6 +1,10 @@
 # Yupeng Lu
 
-AI & backend engineer at Baidu. Previously at Cookiy AI. [Work with me](https://brickerp.github.io/hire/) · [X](https://x.com/trashConsumer)
+<p><a href="https://github.com/baidu"><img src="assets/baidu-wordmark.png" width="102" align="middle" alt="Baidu 百度"></a> &nbsp; <strong>Software Engineer</strong> · MeDo / 秒哒</p>
+
+I build AI agents and backend systems. Previously at Cookiy AI.
+
+[Commits](#selected-public-commits) · [Work with me](https://brickerp.github.io/hire/) · [X](https://x.com/trashConsumer)
 
 <p>
 <a href="https://brickerp.github.io/work/quant/"><picture>
@@ -24,6 +28,14 @@ Following a request from a tool call to a family-visible record.
 [Trading architecture](https://brickerp.github.io/work/quant/architecture/) · [WeChat × OpenCode](https://github.com/BrickerP/wechat-opencode-bot)
 
 [Portfolio](https://brickerp.github.io/) · [The Compute Ledger](https://brickerp.github.io/ai-usage-report/) · [Email](mailto:yplmicro@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yupeng-lu-41b269454/)
+
+## Selected public commits
+
+- [2026-11-24 · `606645c`](https://github.com/BrickerP/wechat-opencode-bot/commit/606645c83ef9a3c1619c7a9bab9e4c7da96085a0) · **WeChat × OpenCode** · Run tasks in parallel and isolate competing edits in separate checkouts.
+- [2026-11-23 · `06aeaf8`](https://github.com/BrickerP/pico-wuxia-arena/commit/06aeaf8d15650ba101a517c6ff24a1205f8f247d) · **PICO Wuxia Arena** · Track head motion independently so a head update cannot replay a hand action.
+- [2026-10-20 · `bed49b7`](https://github.com/BrickerP/agent-stack-index/commit/bed49b780b4ea1b43dd3f80574c1307631ce0a66) · **Agent Stack Index** · Retest apparent wording effects against sampling noise and revise the published claims.
+
+[Browse my commits on GitHub →](https://github.com/search?q=author%3ABrickerP+merge%3Afalse&type=commits)
 
 ## Experience
 
