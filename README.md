@@ -13,7 +13,12 @@ AI & backend engineer at Baidu. Previously at Cookiy AI. [Commits](#selected-pub
 
 ### [Which tools do coding agents pick?](https://brickerp.github.io/agent-stack-index/)
 
-10 models, 29 categories, and the stacks they reach for.
+<p>
+<a href="https://github.com/BrickerP/agent-stack-index/blob/main/releases/2026-10/REPORT.md"><picture>
+  <source media="(min-width: 901px) and (max-width: 1150px)" width="38%" srcset="assets/stack-choices-2026-10.svg">
+  <img src="assets/stack-choices-2026-10.svg" width="252" alt="October 2026 pilot: 10 models, 29 categories. 12 had a settled default, 7 leaned toward one tool, and 10 were contested.">
+</picture></a>
+</p>
 
 ### [Did the assistant actually contact anyone?](https://github.com/yf0522/ai-companion-runtime/pull/57)
 
