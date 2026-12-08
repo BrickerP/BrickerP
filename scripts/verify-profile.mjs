@@ -165,6 +165,7 @@ const requiredLinks = [
   'https://brickerp.github.io/work/quant/architecture/',
   'https://github.com/BrickerP/wechat-opencode-bot',
   'https://brickerp.github.io/agent-stack-index/',
+  'https://github.com/BrickerP/agent-stack-index/blob/main/releases/2026-10/REPORT.md',
   'https://github.com/yf0522/ai-companion-runtime/pull/57',
   'https://brickerp.github.io/',
   'https://brickerp.github.io/ai-usage-report/',
@@ -184,7 +185,7 @@ for (const fact of resumeFacts) assert.ok(readme.includes(fact), `README missing
 assert.ok(readme.startsWith('# Yupeng Lu\n'), 'profile starts with the author');
 assert.doesNotMatch(readme, /<svg\b|github\.com\/BrickerP\/quant-trading(?:[)\/#]|$)/i, 'use a local illustration and the public trading case study');
 
-const noteImages = ['opening-minute.svg', 'opening-minute-compact.svg'];
+const noteImages = ['opening-minute.svg', 'opening-minute-compact.svg', 'stack-choices-2026-10.svg'];
 const fieldNote = readme.match(/<a href="https:\/\/brickerp\.github\.io\/work\/quant\/"><picture>([\s\S]+?)<\/picture><\/a>/)?.[1];
 assert.ok(fieldNote, 'the illustrated note should open the public technical sheet');
 assert.match(fieldNote, /<source[^>]*media="\(max-width: [0-9]+px\)"[^>]*srcset="assets\/opening-minute-compact\.svg"/, 'narrow screens get the compact note');
@@ -287,7 +288,7 @@ assert.match(readme, /<img src="assets\/research-and-notes\.svg"[^>]*alt="Resear
 const label = await readLocalReference(assetRoot, 'research-and-notes.svg');
 assert.match(label, /<title[^>]*>Research &amp; notes<\/title>/);
 const reservedAssets = new Set([...notebookAssets.map(({ file }) => file), ...noteImages, 'research-and-notes.svg']);
-assert.deepEqual(assetNames.filter((name) => !reservedAssets.has(name)), assets.map(({ file }) => file).sort(), `assets must contain exactly the ${assets.length} approved Human Zine spreads plus the notebook assets and opening-minute illustration`);
+assert.deepEqual(assetNames.filter((name) => !reservedAssets.has(name)), assets.map(({ file }) => file).sort(), `assets must contain exactly the ${assets.length} approved Human Zine spreads plus the notebook assets and field-note illustrations`);
 
 const svgs = new Map();
 const visibleCopy = [];

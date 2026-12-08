@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="110" viewBox="0 0 252 110" role="img" aria-labelledby="title desc">
+  <title id="title">Coding models’ tool choices, October 2026 pilot</title>
+  <desc id="desc">Across 29 categories, 12 had a settled default, 7 leaned toward one tool, and 10 were contested.</desc>
+  <rect width="252" height="110" rx="3" fill="#faf9f4"/>
+  <text x="11" y="18" font-family="Georgia, serif" font-size="14" font-style="italic" fill="#3f554f">10 models · 29 categories</text>
+  <g font-family="Arial, sans-serif" font-size="12" fill="#263d36">
+    <text x="11" y="43">Settled</text>
+    <text x="11" y="69">Leaning</text>
+    <text x="11" y="95">Contested</text>
+  </g>
+  <g stroke-width="9">
+    <path d="M83 39h125" stroke="#315e54"/>
+    <path d="M83 65h72.92" stroke="#839c88"/>
+    <path d="M83 91h104.17" stroke="#b5684f"/>
+  </g>
+  <g font-family="monospace" font-size="13" fill="#344339">
+    <text x="214" y="43">12</text>
+    <text x="161" y="69">7</text>
+    <text x="194" y="95">10</text>
+  </g>
+</svg>
