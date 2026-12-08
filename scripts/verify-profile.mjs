@@ -158,7 +158,6 @@ const resumeFacts = [
   'B.A. Physics, Ohio State University, 2021.',
 ];
 const requiredLinks = [
-  'https://github.com/baidu',
   'https://github.com/search?q=author%3ABrickerP+merge%3Afalse&type=commits',
   'https://brickerp.github.io/hire/',
   'https://x.com/trashConsumer',
@@ -203,7 +202,6 @@ assert.ok(selectedCommits.length > 0, 'include a dated public commit with its pe
 for (const [, , shortSha, sha] of selectedCommits) {
   assert.equal(shortSha, sha.slice(0, shortSha.length), 'display the linked commit SHA');
 }
-assert.match(readme, /<a href="https:\/\/github\.com\/baidu"><img src="assets\/baidu-wordmark\.png"[^>]*alt="Baidu 百度"/, 'the employer wordmark needs its name and public destination');
 
 const prose = readme.replace(commitLink, 'commit').split('\n')
   .filter((line) => !line.trimStart().startsWith('<'))
@@ -288,7 +286,7 @@ for (const file of noteImages) {
 assert.match(readme, /<img src="assets\/research-and-notes\.svg"[^>]*alt="Research &amp; notes"/, 'give the reading list a theme-independent label');
 const label = await readLocalReference(assetRoot, 'research-and-notes.svg');
 assert.match(label, /<title[^>]*>Research &amp; notes<\/title>/);
-const reservedAssets = new Set(['baidu-wordmark.png', ...notebookAssets.map(({ file }) => file), ...noteImages, 'research-and-notes.svg']);
+const reservedAssets = new Set([...notebookAssets.map(({ file }) => file), ...noteImages, 'research-and-notes.svg']);
 assert.deepEqual(assetNames.filter((name) => !reservedAssets.has(name)), assets.map(({ file }) => file).sort(), `assets must contain exactly the ${assets.length} approved Human Zine spreads plus the notebook assets and opening-minute illustration`);
 
 const svgs = new Map();

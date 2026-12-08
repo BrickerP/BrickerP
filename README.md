@@ -1,10 +1,6 @@
 # Yupeng Lu
 
-<p><a href="https://github.com/baidu"><img src="assets/baidu-wordmark.png" width="102" align="middle" alt="Baidu 百度"></a> &nbsp; <strong>Software Engineer</strong> · MeDo / 秒哒</p>
-
-I build AI agents and backend systems. Previously at Cookiy AI.
-
-[Commits](#selected-public-commits) · [Work with me](https://brickerp.github.io/hire/) · [X](https://x.com/trashConsumer)
+AI & backend engineer at Baidu. Previously at Cookiy AI. [Commits](#selected-public-commits) · [Work with me](https://brickerp.github.io/hire/) · [X](https://x.com/trashConsumer)
 
 <p>
 <a href="https://brickerp.github.io/work/quant/"><picture>
