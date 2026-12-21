@@ -152,7 +152,7 @@ const resumeFacts = [
   '1,040 PRs at Cookiy.',
   '**SMU** · Software Engineer · Feb 2024 to Jan 2026 · Los Angeles, CA',
   '**Huawei** · Software Engineer, SPU Development · Apr 2023 to Feb 2024 · Beijing',
-  'TypeScript/Node.js, Python, Java/Spring Boot, MCP, agent guardrails, evals, billing, real-time systems/LiveKit, distributed systems, Kafka, Kubernetes, AWS.',
+  'TypeScript/Node.js, Python, Java/Spring Boot, Lean 4, MCP, agent guardrails, evals, billing, real-time systems/LiveKit, distributed systems, Kafka, Kubernetes, AWS.',
   '1,577 stars.',
   'M.S. Mathematical Finance & FinTech, Boston University, Jan 2023.',
   'B.A. Physics, Ohio State University, 2021.',
@@ -163,6 +163,8 @@ const requiredLinks = [
   'https://x.com/trashConsumer',
   'https://brickerp.github.io/work/quant/',
   'https://brickerp.github.io/work/quant/architecture/',
+  'https://brickerp.github.io/work/lean-ledger/',
+  'https://github.com/BrickerP/ai-usage-report',
   'https://github.com/BrickerP/wechat-opencode-bot',
   'https://brickerp.github.io/agent-stack-index/',
   'https://github.com/BrickerP/agent-stack-index/blob/main/releases/2026-10/REPORT.md',
@@ -196,7 +198,9 @@ assert.match(readme, /<br clear="all">[\s\S]+## Experience/, 'clear the floating
 // from the GitHub API on 2026-11-30. Earlier-role dates are from
 // https://brickerp.github.io/about/ (SMU Feb 2024 to Jan 2026, Huawei Apr 2023 to Feb 2024).
 // The Agent Stack Index October pilot covers 10 models and 29 categories.
-const tracedFigures = new Set(['10', '29', '20', '07', '08', '19', '41', '600+', '1,040', '1,577', '2021', '2023', '2024', '2025', '2026']);
+// The Compute Ledger Lean 4 core (BrickerP/ai-usage-report@3901d7e) proves 21 theorems
+// after fixing a $1,877.83 cache_write folding bug (BrickerP/ai-usage-report@986dc2c).
+const tracedFigures = new Set(['4', '10', '21', '29', '20', '07', '08', '19', '41', '600+', '1,040', '1,577', '1,877', '2021', '2023', '2024', '2025', '2026']);
 const commitLink = /\[(\d{4}-\d{2}-\d{2}) · `([0-9a-f]{7})`\]\(https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/commit\/([0-9a-f]{40})\)/g;
 const selectedCommits = [...readme.matchAll(commitLink)];
 assert.ok(selectedCommits.length > 0, 'include a dated public commit with its permalink');
