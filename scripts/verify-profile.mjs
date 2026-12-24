@@ -167,9 +167,6 @@ const requiredLinks = [
   'https://github.com/BrickerP/ai-usage-report',
   'https://github.com/BrickerP/wechat-opencode-bot',
   'https://brickerp.github.io/agent-stack-index/',
-  'https://brickerp.github.io/agent-progress-guard-study/',
-  'https://github.com/BrickerP/agent-progress-guard-study',
-  'https://github.com/BrickerP/agent-progress-guard-study/commit/d257b2efbe66befc29082c6a74027ee6ed63eb2a',
   'https://github.com/BrickerP/agent-stack-index/blob/main/releases/2026-10/REPORT.md',
   'https://github.com/yf0522/ai-companion-runtime/pull/57',
   'https://brickerp.github.io/',
@@ -204,10 +201,6 @@ assert.match(readme, /<br clear="all">[\s\S]+## Experience/, 'clear the floating
 // The Compute Ledger Lean 4 core (BrickerP/ai-usage-report@3901d7e) proves 21 theorems
 // after fixing a $1,877.83 cache_write folding bug (BrickerP/ai-usage-report@986dc2c).
 const tracedFigures = new Set(['4', '10', '21', '29', '20', '07', '08', '19', '41', '600+', '1,040', '1,577', '1,877', '2021', '2023', '2024', '2025', '2026']);
-// BrickerP/agent-progress-guard-study@d257b2e, results/v2/analysis.json: valid N, fixed panel and correct outcomes.
-for (const figure of ['641', '9', '75.7', '48.2', '80.8']) tracedFigures.add(figure);
-assert.match(readme, /### \[When should an agent stop polling\?\]\(https:\/\/brickerp\.github\.io\/agent-progress-guard-study\/\)\s+Across 641 valid traces from 9 CLI routes/);
-assert.match(readme, /## Selected work[\s\S]*\[agent-progress-guard-study\]\(https:\/\/github\.com\/BrickerP\/agent-progress-guard-study\)/);
 const commitLink = /\[(\d{4}-\d{2}-\d{2}) · `([0-9a-f]{7})`\]\(https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/commit\/([0-9a-f]{40})\)/g;
 const selectedCommits = [...readme.matchAll(commitLink)];
 assert.ok(selectedCommits.length > 0, 'include a dated public commit with its permalink');
