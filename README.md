@@ -11,10 +11,6 @@ AI & backend engineer at Baidu. Previously at Cookiy AI. [Commits](#selected-pub
 
 <img src="assets/research-and-notes.svg" width="148" alt="Research &amp; notes">
 
-### [When should an agent stop polling?](https://brickerp.github.io/agent-progress-guard-study/)
-
-Across 641 valid traces from 9 CLI routes, progress + ETA scored 75.7% on synthetic jobs, exact repeat 48.2%, and no guard 80.8%.
-
 ### [Which tools do coding agents pick?](https://brickerp.github.io/agent-stack-index/)
 
 <p>
@@ -40,7 +36,6 @@ Following a request from a tool call to a family-visible record.
 
 ## Selected public commits
 
-- [2026-12-24 · `d257b2e`](https://github.com/BrickerP/agent-progress-guard-study/commit/d257b2efbe66befc29082c6a74027ee6ed63eb2a) · **Agent Progress Guard Study** · Publish the preregistered replay data, paired outcomes and cost analysis.
 - [2026-12-21 · `3901d7e`](https://github.com/BrickerP/ai-usage-report/commit/3901d7e81bca252179f9307df406fd85e8e37e11) · **The Compute Ledger** · Replace the Python pricing, reducer, and audit core with a pure-stdlib Lean 4 binary proving 21 invariants at build time.
 - [2026-11-24 · `606645c`](https://github.com/BrickerP/wechat-opencode-bot/commit/606645c83ef9a3c1619c7a9bab9e4c7da96085a0) · **WeChat × OpenCode** · Run tasks in parallel and isolate competing edits in separate checkouts.
 - [2026-11-23 · `06aeaf8`](https://github.com/BrickerP/pico-wuxia-arena/commit/06aeaf8d15650ba101a517c6ff24a1205f8f247d) · **PICO Wuxia Arena** · Track head motion independently so a head update cannot replay a hand action.
@@ -73,7 +68,6 @@ TypeScript/Node.js, Python, Java/Spring Boot, Lean 4, MCP, agent guardrails, eva
 - [user-research-skill](https://github.com/cookiy-ai/user-research-skill) (Cookiy). End-to-end user research for AI agents. 1,577 stars.
 - [cookiy-cli](https://github.com/cookiy-ai/cookiy-cli). Cookiy CLI for user research from the terminal.
 - [ai-usage-report](https://github.com/BrickerP/ai-usage-report). Multi-machine AI compute ledger with a pure-stdlib Lean 4 verified accounting core.
-- [agent-progress-guard-study](https://github.com/BrickerP/agent-progress-guard-study). Preregistered comparison of four polling policies. [Read the paper](https://brickerp.github.io/agent-progress-guard-study/).
 - [agent-stack-index](https://github.com/BrickerP/agent-stack-index). What AI coding models pick when they start a project from scratch. Open data.
 - [mcp-stdio-allowlist](https://github.com/BrickerP/mcp-stdio-allowlist). Allowlist guard for MCP stdio tool calls.
 - [agent-loop-breaker](https://github.com/BrickerP/agent-loop-breaker). Trips tool-retry and sign-off dead loops in an agent run.
