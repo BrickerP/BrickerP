@@ -20,6 +20,10 @@ AI & backend engineer at Baidu. Previously at Cookiy AI. [Commits](#selected-pub
 </picture></a>
 </p>
 
+### [How well do coding agents operate real CLI tools?](https://brickerp.github.io/agent-tool-sense/)
+
+Companion to Agent Stack Index (Tool Taste × Tool Sense). Across 6,400 real-shell sessions (10 models, 32 opaque traps), native clean_touch spans 27.8 pp (84.1% vs 56.2%); a 4-line contract + live guard lifts hygiene +7.0 pp while process lifecycle stays flat (+1.8 pp).
+
 ### [Did the assistant actually contact anyone?](https://github.com/yf0522/ai-companion-runtime/pull/57)
 
 Following a request from a tool call to a family-visible record.
@@ -36,6 +40,7 @@ Following a request from a tool call to a family-visible record.
 
 ## Selected public commits
 
+- [2026-12-25 · `e1e66b1`](https://github.com/BrickerP/agent-tool-sense/commit/e1e66b1ac2ae977591473bdf2e5d524aede85727) · **Agent Tool Sense** · Publish the locked 6,400-session real-shell benchmark across 10 models, 72-session OpenCode cross-check, and 107,241-call CLI wait census.
 - [2026-12-21 · `3901d7e`](https://github.com/BrickerP/ai-usage-report/commit/3901d7e81bca252179f9307df406fd85e8e37e11) · **The Compute Ledger** · Replace the Python pricing, reducer, and audit core with a pure-stdlib Lean 4 binary proving 21 invariants at build time.
 - [2026-11-24 · `606645c`](https://github.com/BrickerP/wechat-opencode-bot/commit/606645c83ef9a3c1619c7a9bab9e4c7da96085a0) · **WeChat × OpenCode** · Run tasks in parallel and isolate competing edits in separate checkouts.
 - [2026-11-23 · `06aeaf8`](https://github.com/BrickerP/pico-wuxia-arena/commit/06aeaf8d15650ba101a517c6ff24a1205f8f247d) · **PICO Wuxia Arena** · Track head motion independently so a head update cannot replay a hand action.
@@ -69,6 +74,7 @@ TypeScript/Node.js, Python, Java/Spring Boot, Lean 4, MCP, agent guardrails, eva
 - [cookiy-cli](https://github.com/cookiy-ai/cookiy-cli). Cookiy CLI for user research from the terminal.
 - [ai-usage-report](https://github.com/BrickerP/ai-usage-report). Multi-machine AI compute ledger with a pure-stdlib Lean 4 verified accounting core.
 - [agent-stack-index](https://github.com/BrickerP/agent-stack-index). What AI coding models pick when they start a project from scratch. Open data.
+- [agent-tool-sense](https://github.com/BrickerP/agent-tool-sense). Companion to `agent-stack-index` (Tool Taste × Tool Sense): how cleanly 10 coding models operate real CLI tools across 6,400 sandboxed sessions. [Read the report](https://brickerp.github.io/agent-tool-sense/).
 - [mcp-stdio-allowlist](https://github.com/BrickerP/mcp-stdio-allowlist). Allowlist guard for MCP stdio tool calls.
 - [agent-loop-breaker](https://github.com/BrickerP/agent-loop-breaker). Trips tool-retry and sign-off dead loops in an agent run.
 - [agent-event-bus](https://github.com/BrickerP/agent-event-bus). Append-only hash-chained log of agent tool calls and decisions, with replay.

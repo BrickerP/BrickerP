@@ -167,6 +167,9 @@ const requiredLinks = [
   'https://github.com/BrickerP/ai-usage-report',
   'https://github.com/BrickerP/wechat-opencode-bot',
   'https://brickerp.github.io/agent-stack-index/',
+  'https://brickerp.github.io/agent-tool-sense/',
+  'https://github.com/BrickerP/agent-tool-sense',
+  'https://github.com/BrickerP/agent-tool-sense/commit/e1e66b1ac2ae977591473bdf2e5d524aede85727',
   'https://github.com/BrickerP/agent-stack-index/blob/main/releases/2026-10/REPORT.md',
   'https://github.com/yf0522/ai-companion-runtime/pull/57',
   'https://brickerp.github.io/',
@@ -201,6 +204,10 @@ assert.match(readme, /<br clear="all">[\s\S]+## Experience/, 'clear the floating
 // The Compute Ledger Lean 4 core (BrickerP/ai-usage-report@3901d7e) proves 21 theorems
 // after fixing a $1,877.83 cache_write folding bug (BrickerP/ai-usage-report@986dc2c).
 const tracedFigures = new Set(['4', '10', '21', '29', '20', '07', '08', '19', '41', '600+', '1,040', '1,577', '1,877', '2021', '2023', '2024', '2025', '2026']);
+// BrickerP/agent-tool-sense@e1e66b1, releases/2026-12/results.json: 6,400 real-shell sessions (32 traps, 27.8 pp spread: 84.1% vs 56.2%, +7.0 pp hygiene lift vs +1.8 pp process), 72 OpenCode sessions, 107,241 pooled shell calls.
+for (const figure of ['6,400', '32', '27.8', '84.1', '56.2', '7.0', '1.8', '72', '107,241']) tracedFigures.add(figure);
+assert.match(readme, /### \[How well do coding agents operate real CLI tools\?\]\(https:\/\/brickerp\.github\.io\/agent-tool-sense\/\)\s+Companion to Agent Stack Index/);
+assert.match(readme, /## Selected work[\s\S]*\[agent-tool-sense\]\(https:\/\/github\.com\/BrickerP\/agent-tool-sense\)/);
 const commitLink = /\[(\d{4}-\d{2}-\d{2}) · `([0-9a-f]{7})`\]\(https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/commit\/([0-9a-f]{40})\)/g;
 const selectedCommits = [...readme.matchAll(commitLink)];
 assert.ok(selectedCommits.length > 0, 'include a dated public commit with its permalink');
